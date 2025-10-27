@@ -1,0 +1,35 @@
+.app {  
+  display: flex;  
+  flex-direction: column;  
+  align-items: center;  
+  justify-content: center;  
+  height: 100vh;  
+  padding: 20px;  
+  font-family: sans-serif;
+  text-align: center;
+}  
+  
+.welcome-message, .info-panel {  
+  margin: 20px;  
+  padding: 20px;  
+  border: 1px solid #ccc;  
+  border-radius: 8px;  
+  width: 300px;  
+}  
+  
+@media (max-width: 600px) {  
+  .app {  
+    flex-direction: column;  
+  }  
+} 
+
+.container {
+    border: 1px solid black;
+    height: 300px;
+}
+.navigation-menu_container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px 30px;
+}
